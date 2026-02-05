@@ -1,3 +1,3 @@
 mkdocs
-mkdocs-wikilinks-plugin
+mkdocs-roamlinks-plugin
 PyYAML
