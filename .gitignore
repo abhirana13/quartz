@@ -1,0 +1,12 @@
+# Build output
+site/
+
+# Generated docs
+/docs/
+
+# Python
+__pycache__/
+.venv/
+
+# OS
+.DS_Store
