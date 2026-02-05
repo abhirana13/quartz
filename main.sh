@@ -1,0 +1,1 @@
+VAULT_DIR=/Users/abhishekrana/Documents/Obsidian/Office DOCS_DIR=docs python3 scripts/publish_notes.py
